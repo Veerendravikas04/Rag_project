@@ -1,0 +1,208 @@
+[
+  {
+    "id": "q0",
+    "question": "What ranking function does OrionSearch use?",
+    "answers": [
+      "BM25",
+      "bm25"
+    ]
+  },
+  {
+    "id": "q1",
+    "question": "State a key feature of OrionSearch.",
+    "answers": [
+      "supports",
+      "field-level",
+      "boosting",
+      "phrase",
+      "queries"
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "State a key feature of OrionSearch.",
+    "answers": [
+      "indexer",
+      "uses",
+      "incremental",
+      "segment",
+      "merges"
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "State a key feature of OrionSearch.",
+    "answers": [
+      "synonym",
+      "expansion",
+      "configured",
+      "orion.yml"
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "State a key feature of OrionSearch.",
+    "answers": [
+      "query",
+      "language",
+      "supports",
+      "proximity",
+      "operators",
+      "using"
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answers": [
+      "PPO",
+      "SAC",
+      "ppo",
+      "sac"
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answers": [
+      "PPO",
+      "SAC",
+      "ppo",
+      "sac"
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answers": [
+      "PPO",
+      "SAC",
+      "ppo",
+      "sac"
+    ]
+  },
+  {
+    "id": "q8",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answers": [
+      "PPO",
+      "SAC",
+      "ppo",
+      "sac"
+    ]
+  },
+  {
+    "id": "q9",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answers": [
+      "PPO",
+      "SAC",
+      "ppo",
+      "sac"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "poseidonfs",
+      "object",
+      "store",
+      "optimized",
+      "large",
+      "sequential"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "supports",
+      "s3-compatible",
+      "apis",
+      "lifecycle",
+      "policies"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "What erasure coding scheme is used by PoseidonFS?",
+    "answers": [
+      "6+3",
+      "6 + 3",
+      "6-3"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "poseidonfs",
+      "uses",
+      "tiered",
+      "cache",
+      "with",
+      "nvme"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "audit",
+      "logs",
+      "retained",
+      "days"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "atlasnlp",
+      "multilingual",
+      "text",
+      "processing",
+      "suite"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "provides",
+      "sentence",
+      "splitting",
+      "lemmatization",
+      "languages"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "In what format are AtlasNLP models packaged for portability?",
+    "answers": [
+      "ONNX",
+      "onnx"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "atlasnlp",
+      "rule-based",
+      "fallback",
+      "rare",
+      "tokens"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "dictionaries",
+      "configured",
+      "atlas.yml"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+numpy
+pandas
+scikit-learn
+scipy
+tqdm
+jsonlines
+nltk
+
+
+# Embeddings
+sentence-transformers 
+torch             
+
+# Optional classical retrieval (TF-IDF/BM25)
+rank_bm25
+
+# Local LLM support
+transformers           # for local HuggingFace LLMs
+accelerate            # optimization for running models on CPU/GPU
+bitsandbytes          # for quantized LLMs (if using big models like Mistral)
+
+# Utilities
+faiss-cpu             # for fast vector retrieval (optional)

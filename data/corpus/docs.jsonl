@@ -1,0 +1,22 @@
+{"id": "d0", "title": "Orion Search", "text": "It supports field-level boosting and phrase queries. Synonym expansion is configured in `orion.yml`."}
+{"id": "d1", "title": "Orion Search", "text": "The indexer uses incremental segment merges. Settings can be tuned per environment."}
+{"id": "d2", "title": "Orion Search", "text": "The query language supports proximity operators using `~k` syntax. OrionSearch is a full-text search engine with BM25 ranking."}
+{"id": "d3", "title": "OrionSearch", "text": "OrionSearch community survey results will be published next quarter."}
+{"id": "d4", "title": "O-Search", "text": "O-Search release notes mention minor UI tweaks and logging improvements."}
+{"id": "d5", "title": "MercuryRL", "text": "It includes PPO and SAC reference implementations. MercuryRL uses YAML experiment manifests. Trajectories can be exported to NumPy NPZ files."}
+{"id": "d6", "title": "MercuryRL", "text": "MercuryRL is a reinforcement learning toolkit for robotics. Sim2real transfer is assisted by domain randomization utilities."}
+{"id": "d7", "title": "MercuryRL", "text": "Users on forums discussed MercuryRL tutorials and workshop schedules."}
+{"id": "d8", "title": "MercuryRL", "text": "MercuryRL release notes mention minor UI tweaks and logging improvements."}
+{"id": "d9", "title": "PoseidonFS", "text": "PoseidonFS uses a tiered cache with NVMe and RAM. Audit logs are retained for 365 days."}
+{"id": "d10", "title": "PoseidonFS", "text": "PoseidonFS is an object store optimized for large sequential writes. Data is erasure-coded with a 6+3 scheme by default. It supports S3-compatible APIs and lifecycle policies."}
+{"id": "d11", "title": "PoseidonFS", "text": "PoseidonFS release notes mention minor UI tweaks and logging improvements."}
+{"id": "d12", "title": "PoseidonFS", "text": "PoseidonFS release notes mention minor UI tweaks and logging improvements."}
+{"id": "d13", "title": "PoseidonFS", "text": "PoseidonFS release notes mention minor UI tweaks and logging improvements."}
+{"id": "d14", "title": "PoseidonFS", "text": "PoseidonFS community survey results will be published next quarter."}
+{"id": "d15", "title": "AtlasNLP", "text": "Dictionaries are configured in `atlas.yml`. AtlasNLP has a rule-based fallback for rare tokens. AtlasNLP is a multilingual text processing suite."}
+{"id": "d16", "title": "AtlasNLP", "text": "It offers sentence splitting, NER, and lemmatization for 50+ languages. Settings can be tuned per environment."}
+{"id": "d17", "title": "AtlasNLP", "text": "Models are packaged in ONNX format for portability."}
+{"id": "d18", "title": "AtlasNLP", "text": "Users on forums discussed AtlasNLP tutorials and workshop schedules."}
+{"id": "d19", "title": "AtlasNLP", "text": "AtlasNLP community survey results will be published next quarter."}
+{"id": "d20", "title": "AtlasNLP", "text": "AtlasNLP release notes mention minor UI tweaks and logging improvements."}
+{"id": "d21", "title": "AtlasNLP", "text": "AtlasNLP release notes mention minor UI tweaks and logging improvements."}

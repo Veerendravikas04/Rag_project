@@ -1,0 +1,102 @@
+[
+  {
+    "id": "q0",
+    "question": "What ranking function does OrionSearch use?",
+    "answer": "OrionSearch uses BM25 ranking."
+  },
+  {
+    "id": "q1",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q2",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q3",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q4",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q5",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answer": "PPO."
+  },
+  {
+    "id": "q6",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answer": "PPO."
+  },
+  {
+    "id": "q7",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answer": "PPO."
+  },
+  {
+    "id": "q8",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answer": "PPO."
+  },
+  {
+    "id": "q9",
+    "question": "Name one RL algorithm included in MercuryRL.",
+    "answer": "PPO."
+  },
+  {
+    "id": "q10",
+    "question": "State a key feature of PoseidonFS.",
+    "answer": "PoseidonFS is an object store optimized for large sequential writes."
+  },
+  {
+    "id": "q11",
+    "question": "State a key feature of PoseidonFS.",
+    "answer": "PoseidonFS is an object store optimized for large sequential writes."
+  },
+  {
+    "id": "q12",
+    "question": "What erasure coding scheme is used by PoseidonFS?",
+    "answer": "PoseidonFS uses a 6+3 scheme."
+  },
+  {
+    "id": "q13",
+    "question": "State a key feature of PoseidonFS.",
+    "answer": "PoseidonFS is an object store optimized for large sequential writes."
+  },
+  {
+    "id": "q14",
+    "question": "State a key feature of PoseidonFS.",
+    "answer": "PoseidonFS is an object store optimized for large sequential writes."
+  },
+  {
+    "id": "q15",
+    "question": "State a key feature of AtlasNLP.",
+    "answer": "AtlasNLP provides a comprehensive set of tools for natural language processing, including text classification, sentiment analysis, and entity recognition."
+  },
+  {
+    "id": "q16",
+    "question": "State a key feature of AtlasNLP.",
+    "answer": "AtlasNLP provides a comprehensive set of tools for natural language processing, including text classification, sentiment analysis, and entity recognition."
+  },
+  {
+    "id": "q17",
+    "question": "In what format are AtlasNLP models packaged for portability?",
+    "answer": "AtlasNLP models are packaged in ONNX format for portability."
+  },
+  {
+    "id": "q18",
+    "question": "State a key feature of AtlasNLP.",
+    "answer": "AtlasNLP provides a comprehensive set of tools for natural language processing, including text classification, sentiment analysis, and entity recognition."
+  },
+  {
+    "id": "q19",
+    "question": "State a key feature of AtlasNLP.",
+    "answer": "AtlasNLP provides a comprehensive set of tools for natural language processing, including text classification, sentiment analysis, and entity recognition."
+  }
+]

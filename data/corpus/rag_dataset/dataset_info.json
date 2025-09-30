@@ -1,0 +1,46 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "json",
+  "dataset_size": 2517,
+  "description": "",
+  "download_checksums": {
+    "C:/Users/LOCAL ACnT/Downloads/lavanyapattabathuni32@gmail.com/lavanyapattabathuni32@gmail.com/src/../data/corpus/docs.jsonl": {
+      "num_bytes": 3045,
+      "checksum": null
+    }
+  },
+  "download_size": 3045,
+  "features": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "title": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 5562,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 2517,
+      "num_examples": 22,
+      "dataset_name": "json"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
