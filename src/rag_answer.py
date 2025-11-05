@@ -8,7 +8,7 @@ import faiss
 
 #loaded the data from docs.jsonl a
 docs = []
-with open("C:/Users/Perso/Desktop/lavanyapattabathuni32@gmail.com/lavanyapattabathuni32@gmail.com/data/corpus/docs.jsonl", "r", encoding="utf-8") as f:
+with open("C:/Users/Perso/Desktop//data/corpus/docs.jsonl", "r", encoding="utf-8") as f:
     for line in f:
         docs.append(json.loads(line))
 doc_texts = [doc['text'] for doc in docs]
@@ -16,7 +16,7 @@ doc_ids = [doc['id'] for doc in docs]
 
 
 # load the questions from questions.json
-with open("C:/Users/Perso/Desktop/lavanyapattabathuni32@gmail.com/lavanyapattabathuni32@gmail.com/data/corpus/questions.json", "r", encoding="utf-8") as f:
+with open("C:/Users/Perso/Desktopdata/corpus/questions.json", "r", encoding="utf-8") as f:
     questions = json.load(f)
 
 print(f"Loaded {len(docs)} documents")
@@ -120,7 +120,7 @@ Answer concisely:"""
 
 # saving the results to a json file in the submissions folder
 
-with open("C:/Users/Perso/Desktop/lavanyapattabathuni32@gmail.com/lavanyapattabathuni32@gmail.com/submission/rag_answers.json", "w", encoding='utf-8') as f:
+with open("C:/Users/Perso/Desktopsubmission/rag_answers.json", "w", encoding='utf-8') as f:
     json.dump(simple_results, f, indent=2, ensure_ascii=False)
 
 print("Processing complete!")
